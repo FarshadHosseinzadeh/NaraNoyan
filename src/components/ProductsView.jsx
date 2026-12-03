@@ -15,7 +15,8 @@ export default function ProductsView({ brand = "", onPick }) {
           سورترهای Hyundai MIB
         </h1>
         <p className="sub">
-          برای دیدن گالری، فیلم و کاتالوگ هر مدل، روی کارت آن بزنید.
+          برای دیدن خلاصه‌ی مشخصات هر مدل روی کارت آن بزنید؛ فیلم، گالری و
+          کاتالوگ در صفحه‌ی «مشخصات بیشتر» است.
         </p>
         <div className="fl">
           {chips.map((b) => (
@@ -31,14 +32,19 @@ export default function ProductsView({ brand = "", onPick }) {
           ))}
         </div>
       </div>
-      <div className="w mx-auto max-w-[1160px] px-5" style={{ paddingBottom: 70 }}>
+      <div
+        className="w mx-auto max-w-[1160px] px-5"
+        style={{ paddingBottom: 70 }}
+      >
         <div className="pg">
           {list.length ? (
-            list.map((p, i) => <ProductCard key={p.slug} p={p} priority={i < 2} />)
+            list.map((p, i) => (
+              <ProductCard key={p.slug} p={p} priority={i < 2} />
+            ))
           ) : (
             <div className="empty">
-              هنوز محصولی از برند {brand} در سایت ثبت نشده است؛ برای استعلام با ما
-              تماس بگیرید.
+              هنوز محصولی از برند {brand} در سایت ثبت نشده است؛ برای استعلام با
+              ما تماس بگیرید.
             </div>
           )}
         </div>
