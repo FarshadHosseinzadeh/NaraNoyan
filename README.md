@@ -63,3 +63,4 @@ public/images/           تصاویر (اگر عکسی را عوض کردید، 
 
 - Vercel یا Netlify: ریپو را وصل کنید، Build command: `npm run build`، و Environment Variables را وارد کنید (Netlify، Next.js را خودکار تشخیص می‌دهد).
 - سرور شخصی: `npm run build && npm start` (پشت Nginx/PM2).
+# NaraNoyan
